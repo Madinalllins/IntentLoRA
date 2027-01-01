@@ -1,0 +1,81 @@
+{
+  "source": 8995,
+  "target": 1008,
+  "classes": [
+    "activate_my_card",
+    "apple_pay_or_google_pay",
+    "cancel_transfer",
+    "card_acceptance",
+    "card_arrival",
+    "card_delivery_estimate",
+    "cash_withdrawal_not_recognised",
+    "lost_or_stolen_card"
+  ],
+  "test": 320,
+  "non_overlap": 317,
+  "runs": {
+    "frozen": {
+      "trainable": 392,
+      "mean": 0.8052083253860474,
+      "scores": [
+        {
+          "seed": 11,
+          "accuracy": 0.793749988079071,
+          "clean_accuracy": 0.7917981147766113
+        },
+        {
+          "seed": 22,
+          "accuracy": 0.8125,
+          "clean_accuracy": 0.8107255697250366
+        },
+        {
+          "seed": 33,
+          "accuracy": 0.809374988079071,
+          "clean_accuracy": 0.8075709939002991
+        }
+      ]
+    },
+    "lora": {
+      "trainable": 1160,
+      "mean": 0.8604166706403097,
+      "scores": [
+        {
+          "seed": 11,
+          "accuracy": 0.856249988079071,
+          "clean_accuracy": 0.8548895716667175
+        },
+        {
+          "seed": 22,
+          "accuracy": 0.8656250238418579,
+          "clean_accuracy": 0.8643532991409302
+        },
+        {
+          "seed": 33,
+          "accuracy": 0.859375,
+          "clean_accuracy": 0.8580441474914551
+        }
+      ]
+    },
+    "full": {
+      "trainable": 86744,
+      "mean": 0.8916666507720947,
+      "scores": [
+        {
+          "seed": 11,
+          "accuracy": 0.8843749761581421,
+          "clean_accuracy": 0.8832807540893555
+        },
+        {
+          "seed": 22,
+          "accuracy": 0.90625,
+          "clean_accuracy": 0.9053627848625183
+        },
+        {
+          "seed": 33,
+          "accuracy": 0.8843749761581421,
+          "clean_accuracy": 0.8832807540893555
+        }
+      ]
+    }
+  }
+}
